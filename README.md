@@ -1,4 +1,4 @@
-# Python Support Assistant (Langflow RAG)
+# Python Support Assistant (Langflow RAG) - GroundedPy
 
 A grounded AI tutor, built in Langflow, that answers **Python basics** questions only from an approved knowledge base, cites the document it used, and says so when it does not know.
 
