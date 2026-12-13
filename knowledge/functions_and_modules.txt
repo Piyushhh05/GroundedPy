@@ -1,0 +1,53 @@
+PYTHON BASICS: FUNCTIONS AND MODULES
+Document ID: PY-FUNC-001
+
+What is a function?
+A function is a named, reusable block of code. You define it with def and run it by calling its name with parentheses.
+def greet(name):
+    return "Hello, " + name
+
+message = greet("Asha")
+print(message)
+
+Parameters and arguments
+Parameters are the names in the definition, for example name. Arguments are the values you pass when calling, for example "Asha".
+
+return versus print
+return sends a value back to the caller so it can be stored or used later. print only shows text on the screen. A function with no return statement gives back None.
+
+Default values
+def power(base, exponent=2):
+    return base ** exponent
+power(5) uses the default and gives 25. power(5, 3) gives 125. Parameters with defaults must come after parameters without defaults.
+
+Positional and keyword arguments
+Positional arguments are matched by order: power(5, 3). Keyword arguments are matched by name: power(exponent=3, base=5).
+
+*args and **kwargs
+*args collects extra positional arguments into a tuple. **kwargs collects extra keyword arguments into a dictionary.
+
+Scope
+A variable created inside a function is local and does not exist outside it. A variable created outside functions is global. Reading a global inside a function works, but assigning to it creates a new local variable unless you declare it with the global keyword. Passing values in and returning results is usually cleaner.
+
+Docstrings
+A string placed first inside a function describes it: """Return the square of n.""" You can read it with help(function_name).
+
+Mutable default argument pitfall
+Do not use a list or dictionary as a default value, such as def add(item, items=[]). The same list is reused on every call. Use None as the default and create the list inside the function.
+
+Lambda functions
+A lambda is a short anonymous function: square = lambda n: n * n. Use it only for very small expressions.
+
+Modules and imports
+A module is a Python file with reusable code. Bring it in with import.
+import math
+print(math.sqrt(16))
+from math import sqrt
+Python ships with a standard library, including math, random, datetime and os. Third-party packages are installed with pip, for example pip install requests.
+
+Common mistakes
+- Calling a function before it is defined raises a NameError.
+- Forgetting the parentheses, as in greet instead of greet("Asha"), refers to the function without running it.
+- Passing the wrong number of arguments raises a TypeError.
+
+Learn next: lists, tuples, dictionaries and sets.

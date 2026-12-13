@@ -1,0 +1,49 @@
+PYTHON BASICS: ERRORS AND FIRST-LINE TROUBLESHOOTING
+Document ID: PY-ERR-001
+
+How to read a traceback
+When Python stops with an error it prints a traceback. Read it from the bottom: the last line names the error type and a message, and the lines above show which file and line number caused it. Start with that last line and the line number.
+
+Common errors and what they mean
+
+- SyntaxError: the code is not valid Python. Look for a missing colon, a missing bracket or quote, or = used where == was intended. The reported line may be just after the real mistake.
+
+- IndentationError: the spaces at the start of a line are wrong. After a line ending in a colon, the next line must be indented. IndentationError: expected an indented block means that indented code is missing. Do not mix tabs and spaces; use four spaces.
+
+- NameError: you used a name that does not exist yet. Check spelling and capitals, and that the variable or function was defined before the line that uses it.
+
+- TypeError: an operation was used on the wrong type, such as adding a string and a number, or calling a function with the wrong number of arguments.
+
+- ValueError: the type is right but the value is not, such as int("abc").
+
+- IndexError: list index out of range. The position you asked for does not exist. Remember indexes start at 0 and the last valid index is len(items) - 1.
+
+- KeyError: the dictionary does not contain that key. Use .get(key) or check with in.
+
+- ZeroDivisionError: you divided by zero.
+
+- AttributeError: the object has no such method or attribute, often a typo or a None value.
+
+- ModuleNotFoundError: Python cannot find the module you imported. Check the spelling and install the package with pip install name in the same environment you run the code from.
+
+Handling errors with try and except
+try:
+    number = int(input("Number: "))
+except ValueError:
+    print("Please type digits only.")
+Catch specific error types instead of a bare except, so real bugs are not hidden.
+
+Simple debugging steps
+1. Read the last line of the traceback and go to the line number.
+2. Print the values of variables just before the failing line, for example print(type(x), x).
+3. Test small parts of the code on their own.
+4. Check indentation and spelling.
+5. Make one change at a time and run again.
+
+Virtual environments and pip
+A virtual environment keeps one project's packages separate from others. Create one with python -m venv .venv and activate it before installing packages with pip install. On Windows Command Prompt activate with .venv\Scripts\activate.bat. Check the Python version with python --version.
+
+When to ask for help
+Ask a mentor or search the exact error message when the same error remains after several careful attempts, when the error mentions a library you did not write, or when the problem is about installation or the operating system rather than your code.
+
+Learn next: reading files and object-oriented programming (not covered in this knowledge base).

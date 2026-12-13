@@ -1,0 +1,41 @@
+PYTHON BASICS: LISTS, TUPLES, DICTIONARIES AND SETS
+Document ID: PY-DATA-001
+
+Lists
+A list is an ordered, changeable (mutable) collection written with square brackets: numbers = [10, 20, 30]. Items can be of mixed types and duplicates are allowed.
+- Indexing starts at 0: numbers[0] is 10, and numbers[-1] is the last item.
+- Slicing: numbers[0:2] gives [10, 20].
+- Common methods: append(x) adds to the end, insert(i, x), remove(x), pop() removes and returns the last item, sort(), len(numbers) gives the length.
+
+Tuples
+A tuple is an ordered but unchangeable (immutable) collection written with parentheses: point = (3, 4). Use a tuple for fixed data that should not change, such as coordinates. A one-item tuple needs a trailing comma: (5,).
+
+Dictionaries
+A dictionary stores key-value pairs written with curly braces: person = {"name": "Asha", "age": 25}.
+- Read a value with person["name"]. A missing key raises a KeyError, while person.get("email") returns None instead.
+- Add or change with person["city"] = "Pune".
+- Loop with person.items(), person.keys() or person.values().
+- Keys must be unique and immutable (strings, numbers, tuples). Since Python 3.7 dictionaries keep insertion order.
+
+When should I use a dictionary?
+Use a dictionary when you want to look values up by a meaningful name or key instead of a position, such as a user record, settings, or counting how often each word appears. Use a list when order and position matter.
+
+Sets
+A set is an unordered collection of unique items: tags = {"python", "code"}. Duplicates are removed automatically. Sets are fast for membership tests and support union (|), intersection (&) and difference (-). An empty set must be written set(), because {} makes an empty dictionary.
+
+Choosing between them
+- list: ordered and changeable, may contain duplicates.
+- tuple: ordered and fixed.
+- dict: key to value lookup.
+- set: unique items, no order.
+
+List comprehensions
+A compact way to build a list: squares = [n * n for n in range(5)] gives [0, 1, 4, 9, 16]. Add a condition: [n for n in range(10) if n % 2 == 0].
+
+Mutability and copying
+Assigning a list to another name, b = a, does not copy it. Both names point to the same list, so changing one changes the other. Make a copy with a.copy() or a[:].
+
+Membership test
+Use in: 20 in numbers returns True, and "name" in person checks dictionary keys.
+
+Learn next: errors and debugging.

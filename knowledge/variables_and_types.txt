@@ -1,0 +1,50 @@
+PYTHON BASICS: VARIABLES AND DATA TYPES
+Document ID: PY-VAR-001
+
+What is a variable?
+A variable is a name that refers to a value stored in memory. You create one by assigning a value with the = sign. There is no separate declaration step.
+Example:
+age = 25
+name = "Asha"
+price = 19.99
+is_active = True
+
+Naming rules
+- Names may contain letters, digits and underscores, and cannot start with a digit.
+- Names are case-sensitive: score and Score are different variables.
+- Reserved words such as if, for, class and True cannot be used as names.
+- The common style is snake_case for variables, for example total_price.
+
+Dynamic typing
+Python works out the type from the value, and the same name can later refer to a value of a different type. Use type(x) to see the current type.
+
+Basic data types
+- int: whole numbers such as 7 or -3.
+- float: decimal numbers such as 3.14.
+- str: text in quotes such as "hello" or 'hello'.
+- bool: True or False.
+- NoneType: the single value None, meaning no value.
+
+Converting between types
+int("42") gives 42, float("3.5") gives 3.5, str(10) gives "10". Converting text that is not a number, such as int("abc"), raises a ValueError.
+
+Strings
+- Join strings with + or build them with an f-string: f"Hello, {name}".
+- Strings are immutable: you cannot change a character in place, you create a new string.
+- Useful methods include upper(), lower(), strip(), split() and replace().
+
+Operators
+- Arithmetic: + - * / (always gives a float), // (floor division), % (remainder), ** (power).
+- Comparison: == != < > <= >= (these give True or False).
+- Assignment uses =, while comparison uses ==. Mixing them up is a common beginner mistake.
+
+Input and output
+print("text") shows output. input("Question: ") reads text typed by the user and always returns a str, so convert it with int() or float() before doing arithmetic.
+
+Comments
+Everything after # on a line is ignored by Python. Use comments to explain why, not what.
+
+Common mistake
+"Age: " + 25 raises a TypeError because a str and an int cannot be added. Use f"Age: {25}" or str(25).
+
+Learn next: control flow with if statements and loops.

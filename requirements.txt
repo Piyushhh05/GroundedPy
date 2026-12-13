@@ -1,0 +1,2 @@
+# Version the workflow was built and import-tested against (Python 3.12).
+langflow==1.14.0

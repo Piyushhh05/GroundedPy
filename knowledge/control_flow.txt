@@ -1,0 +1,53 @@
+PYTHON BASICS: CONTROL FLOW (IF STATEMENTS AND LOOPS)
+Document ID: PY-FLOW-001
+
+Indentation is part of the syntax
+Python uses indentation, not curly braces, to group code into blocks. The standard is four spaces per level. A line ending with a colon expects an indented block below it.
+
+if, elif and else
+age = 20
+if age >= 18:
+    print("adult")
+elif age >= 13:
+    print("teenager")
+else:
+    print("child")
+Python checks the conditions from top to bottom and runs only the first block whose condition is true.
+
+Comparison and boolean operators
+- Comparison: == != < > <= >=.
+- Combine conditions with and, or and not.
+- Check membership with in, for example "a" in "cat".
+
+Truthy and falsy values
+Empty values count as False in a condition: 0, 0.0, "" (empty string), [] (empty list), {} (empty dictionary), set() and None. Almost everything else counts as True.
+
+The for loop
+A for loop goes through the items of a sequence one by one.
+for fruit in ["apple", "banana"]:
+    print(fruit)
+range(5) produces 0, 1, 2, 3, 4. range(1, 6) produces 1 to 5. range(0, 10, 2) steps by 2.
+enumerate(items) gives the position and the item together: for i, item in enumerate(items).
+
+The while loop
+A while loop repeats as long as its condition stays true.
+count = 0
+while count < 3:
+    print(count)
+    count += 1
+If the condition never becomes false, the loop runs forever. Make sure something inside the loop changes the condition.
+
+For loop versus while loop
+- Use a for loop when you know what you are iterating over, such as a list, a string or a range of numbers.
+- Use a while loop when you repeat until a condition changes and do not know in advance how many times that will take, such as waiting for valid input.
+
+break and continue
+- break stops the loop immediately.
+- continue skips the rest of the current round and moves to the next one.
+
+Common mistakes
+- Forgetting the colon at the end of if, for or while lines gives a SyntaxError.
+- Wrong or missing indentation gives an IndentationError.
+- Using = instead of == in a condition gives a SyntaxError.
+
+Learn next: functions.
